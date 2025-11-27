@@ -1,0 +1,89 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #f3f3f3;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  height: 230px;
+  width: 150px;
+  margin: 20px auto;
+  border: 3px solid #333;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.element {
+  width: 120px;
+  height: 40px;
+  background: #4CAF50;
+  color: white;
+  margin: 3px 0;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.top {
+  background: #2196F3;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+input {
+  padding: 8px;
+  width: 120px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:nth-of-type(1) {
+  background: #4CAF50;
+}
+button:nth-of-type(1):hover {
+  background: #45a049;
+}
+
+button:nth-of-type(2) {
+  background: #f44336;
+}
+button:nth-of-type(2):hover {
+  background: #d32f2f;
+}
+
+button:nth-of-type(3) {
+  background: #333;
+}
+button:nth-of-type(3):hover {
+  background: #555;
+}
+
+#mensaje {
+  margin-top: 10px;
+  color: red;
+  font-weight: bold;
+}

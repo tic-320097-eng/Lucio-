@@ -1,0 +1,107 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #f3f3f3;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+/* Contenedor de la cola */
+.queue {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-end;
+  height: 39px;
+  width: 30%;
+  margin: 20px auto;
+  border: 3px solid #333;
+  background: white;
+  border-radius: 10px;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+/* Elementos dentro de la cola */
+.element {
+  width: 80px;
+  height: 40px;
+  background: #4CAF50;
+  color: white;
+  margin: 0 5px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+/* Elemento del frente */
+.front {
+  background: #2196F3;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+input {
+  padding: 8px;
+  width: 120px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* === BOTONES === */
+button {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Enqueue (verde) */
+button:nth-of-type(1) {
+  background: #4CAF50;
+}
+button:nth-of-type(1):hover {
+  background: #45a049;
+}
+
+/* Dequeue (rojo) */
+button:nth-of-type(2) {
+  background: #f44336;
+}
+button:nth-of-type(2):hover {
+  background: #d32f2f;
+}
+
+/* Ver Frente (gris oscuro) */
+button:nth-of-type(3) {
+  background: #333;
+}
+button:nth-of-type(3):hover {
+  background: #555;
+}
+
+/* Ver Final (azul oscuro) */
+button:nth-of-type(4) {
+  background: #0d47a1;
+}
+button:nth-of-type(4):hover {
+  background: #1565c0;
+}
+
+
+#mensaje {
+  margin-top: 10px;
+  color: red;
+  font-weight: bold;
+}

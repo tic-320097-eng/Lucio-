@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Cola  doble o circular interactiva</title>
+  <link rel="stylesheet" href="estilosC.css">
+</head>
+<body>
+  <h1>Cola Interactiva</h1>
+
+  <div class="queue" id="cola"></div>
+
+    <div class="controls">
+      <input type="text" id="valor" placeholder="Nuevo valor">
+      <button onclick="enqueue()">Enqueue</button>
+      <button onclick="dequeue()">Dequeue</button>
+      <button onclick="verFrente()">Ver Frente</button>
+      <button onclick="verFinal()">Ver Final</button>
+    </div>
+
+
+
+  <p id="mensaje"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
